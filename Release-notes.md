@@ -2,6 +2,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 
 ### Version 1.1.0 (unreleased):
 
+* Upgrade to pac4j 1.9.5
 * Annotations are now also looked up in superclass and implemented interfaces ([#10](https://github.com/pac4j/jax-rs-pac4j/issues/10))
 * `Pac4JSecurityFeature` now can take a default value for the client parameters of `Pac4JSecurity` annotations ([commit](https://github.com/pac4j/jax-rs-pac4j/commit/054caf00f673957152fe1f1a6a9c86a61208da81))
 
