@@ -1,6 +1,6 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
-### Version 1.1.0 (unreleased):
+### Version 1.1.0:
 
 * Upgrade to pac4j 1.9.5
 * Annotations are now also looked up in superclass and implemented interfaces ([#10](https://github.com/pac4j/jax-rs-pac4j/issues/10))
