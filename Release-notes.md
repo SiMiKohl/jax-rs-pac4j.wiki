@@ -1,5 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+### Version 1.1.1 (Unreleased):
+
+* The JAX-RS Filters now honour the HttpActionAdapter setting on pac4j Config object ([#15](https://github.com/pac4j/jax-rs-pac4j/issues/15))
+
 ### Version 1.1.0:
 
 * Upgrade to pac4j 1.9.5
