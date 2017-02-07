@@ -3,7 +3,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 ### Version 1.1.1 (Unreleased):
 
 * Upgrade to pac4j 1.9.6
-* Give access to JAX-RS Providers from the JaxRsContext ([commit](https://github.com/pac4j/jax-rs-pac4j/commit/76867d797a9a47baf364c991ec5c01f4ccf4098a))
+* Give access to JAX-RS `Providers` from the `JaxRsContext` ([commit](https://github.com/pac4j/jax-rs-pac4j/commit/76867d797a9a47baf364c991ec5c01f4ccf4098a))
 * The JAX-RS Filters now honour the `HttpActionAdapter` setting on pac4j `Config` object ([#15](https://github.com/pac4j/jax-rs-pac4j/issues/15))
 * The JAX-RS Filters now honour the `SecurityLogic`, `CallbackLogic` and `ApplicationLogoutLogic` settings on pac4j `Config` object ([#14](https://github.com/pac4j/jax-rs-pac4j/issues/14))
 
