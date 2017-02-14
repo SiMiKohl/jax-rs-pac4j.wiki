@@ -1,6 +1,6 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
-### Version 1.1.1 (Unreleased):
+### Version 1.2.0 (Unreleased):
 
 * Upgrade to pac4j 1.9.6
 * Give access to JAX-RS `Providers` from the `JaxRsContext` ([commit](https://github.com/pac4j/jax-rs-pac4j/commit/76867d797a9a47baf364c991ec5c01f4ccf4098a))
