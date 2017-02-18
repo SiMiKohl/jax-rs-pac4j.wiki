@@ -1,1 +1,1 @@
-* [Release notes](../Release-notes)
+* [Release notes](https://github.com/pac4j/jax-rs-pac4j/wiki/Release-notes)
