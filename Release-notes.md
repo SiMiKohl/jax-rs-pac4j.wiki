@@ -1,6 +1,10 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
-### Version 1.2.1 (Unreleased):
+### Version 2.0.0 (Unreleased)
+
+* Update to pac4j 2.0.0-RC1
+
+### Version 1.2.1:
 
 * The JAX-RS Filters now honour the `SecurityLogic`, `CallbackLogic` and `ApplicationLogoutLogic` settings on pac4j `Config` object ([#14](https://github.com/pac4j/jax-rs-pac4j/issues/14))
 
