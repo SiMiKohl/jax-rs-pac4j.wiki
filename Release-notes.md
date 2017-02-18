@@ -1,6 +1,6 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
-### Version 2.0.0 (Unreleased)
+### Version 2.0.0-RC1 (Unreleased)
 
 * Update to pac4j 2.0.0-RC1
 
