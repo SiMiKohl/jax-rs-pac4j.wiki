@@ -1,5 +1,13 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+### Version 2.0.0-RC2 (Unreleased)
+
+* Do not break app with JAX-RS autoscanning ([#18](https://github.com/pac4j/jax-rs-pac4j/issues/18))
+
+### Version 1.2.2 (Unreleased)
+
+* Do not break app with JAX-RS autoscanning ([#18](https://github.com/pac4j/jax-rs-pac4j/issues/18))
+
 ### Version 2.0.0-RC1
 
 * Update to pac4j 2.0.0-RC1
