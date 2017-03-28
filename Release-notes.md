@@ -7,6 +7,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 ### Version 1.2.2 (Unreleased)
 
 * Do not break app with JAX-RS autoscanning ([#18](https://github.com/pac4j/jax-rs-pac4j/issues/18))
+* Introduce `JaxRsConfig` for extra configurations for the `SecurityFilter` ([commit](https://github.com/pac4j/jax-rs-pac4j/commit/08e40de83b720a10ec7d3918113736af7910f4b5))
 
 ### Version 2.0.0-RC2
 
