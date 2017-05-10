@@ -4,6 +4,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 
 * Update to pac4j 2.0.0
 * Stricter profile injection and support of `Optional` ([#19](https://github.com/pac4j/jax-rs-pac4j/issues/19))
+* Refactor profile injection to support mocking ([commit](https://github.com/pac4j/jax-rs-pac4j/commit/de29cceddf83bdab39d050c7787ba87f39abd7ed))
 
 ### Version 1.2.2 (Unreleased)
 
