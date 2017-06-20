@@ -1,5 +1,10 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+### Version 2.0.1 (Unreleased)
+
+* Fix typo in `GrizzlyJaxRsContext` when setting the `SessionStore` via the constructor ([commit](https://github.com/pac4j/jax-rs-pac4j/commit/1fe0d11cacb74600b1a61e8676c936fbd98f687c))
+* Fix NPE on Grizzly's `SessionStore` when attributes are removed ([#22](https://github.com/pac4j/jax-rs-pac4j/issues/22))
+
 ### Version 2.0.0
 
 * Update to pac4j 2.0.0
