@@ -1,5 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+### Version 2.0.2 (Unreleased)
+
+* Prevent duplicate headers (e.g., for redirect) in response ([commit](https://github.com/pac4j/jax-rs-pac4j/commit/397f8754fba27eb66714104213ca18d691b9592f))
+
 ### Version 2.0.1
 
 * Fix typo in `GrizzlyJaxRsContext` when setting the `SessionStore` via the constructor ([commit](https://github.com/pac4j/jax-rs-pac4j/commit/1fe0d11cacb74600b1a61e8676c936fbd98f687c))
@@ -15,6 +19,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 
 * Do not break app with JAX-RS autoscanning ([#18](https://github.com/pac4j/jax-rs-pac4j/issues/18))
 * Introduce `JaxRsConfig` for extra configurations for the `SecurityFilter` ([commit](https://github.com/pac4j/jax-rs-pac4j/commit/08e40de83b720a10ec7d3918113736af7910f4b5))
+* Prevent duplicate headers (e.g., for redirect) in response ([commit](https://github.com/pac4j/jax-rs-pac4j/commit/0848a59cf9c8180dd986adb8fc1077ceed44eaa5))
 
 ### Version 2.0.0-RC2
 
