@@ -3,6 +3,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 ### Version 2.0.2 (Unreleased)
 
 * Prevent duplicate headers (e.g., for redirect) in response ([commit](https://github.com/pac4j/jax-rs-pac4j/commit/397f8754fba27eb66714104213ca18d691b9592f))
+* Accept all subtypes of form-urlencoded in request parameters ([#27](https://github.com/pac4j/jax-rs-pac4j/issues/27))
 
 ### Version 2.0.1
 
