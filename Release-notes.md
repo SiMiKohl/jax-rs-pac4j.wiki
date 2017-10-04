@@ -2,6 +2,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 
 ### Version 2.0.2 (Unreleased)
 
+* Upgrade to pac4j 2.1.0
 * Set headers, cookies and co on the normal response when auth succeeded ([#29](https://github.com/pac4j/jax-rs-pac4j/pull/29), [dropwizard-pac4j#34](https://github.com/pac4j/dropwizard-pac4j/issues/34))
   * **IMPORTANT**: this means that `skipResponse` will also prevent setting those on the normal response
 * Prevent duplicate headers (e.g., for redirect) in response ([commit](https://github.com/pac4j/jax-rs-pac4j/commit/397f8754fba27eb66714104213ca18d691b9592f))
