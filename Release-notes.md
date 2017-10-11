@@ -1,6 +1,6 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
-### Version 2.0.2 (Unreleased)
+### Version 2.0.2
 
 * Upgrade to pac4j 2.1.0
 * Set headers, cookies and co on the normal response when auth succeeded ([#29](https://github.com/pac4j/jax-rs-pac4j/pull/29), [dropwizard-pac4j#34](https://github.com/pac4j/dropwizard-pac4j/issues/34))
