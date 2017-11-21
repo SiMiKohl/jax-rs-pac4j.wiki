@@ -2,7 +2,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 
 ### Version 2.1.0
 
-* Value injector for RESTEasy, thanks to @yegorius [#6](https://github.com/pac4j/jax-rs-pac4j/issues/6), [#31](https://github.com/pac4j/jax-rs-pac4j/pull/31))
+* Value injector for RESTEasy, thanks to [@yegorius](https://github.com/yegorius) ([#6](https://github.com/pac4j/jax-rs-pac4j/issues/6), [#31](https://github.com/pac4j/jax-rs-pac4j/pull/31))
 
 ### Version 2.0.2
 
