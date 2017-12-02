@@ -1,5 +1,11 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+### Version 2.2.0 (Unreleased)
+
+* Upgrade to pac4j 2.2.0
+* Document and improve `SecurityContext` support ([#32](https://github.com/pac4j/jax-rs-pac4j/issues/32), [#33](https://github.com/pac4j/jax-rs-pac4j/pull/33))
+* **Deprecated** `readFromSession` of `Pac4JProfile`: it is not needed anymore ([#33](https://github.com/pac4j/jax-rs-pac4j/pull/33))
+
 ### Version 2.1.0
 
 * Value injector for RESTEasy, thanks to [@yegorius](https://github.com/yegorius) ([#6](https://github.com/pac4j/jax-rs-pac4j/issues/6), [#31](https://github.com/pac4j/jax-rs-pac4j/pull/31))
