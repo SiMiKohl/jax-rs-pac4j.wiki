@@ -1,5 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+### Version 3.0.0 (Unreleased)
+
+* Upgrade to pac4j 3.0.0
+
 ### Version 2.2.0 (Unreleased)
 
 * Upgrade to pac4j 2.2.0
