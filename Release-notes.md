@@ -3,19 +3,20 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 ### Version 3.0.0 (Unreleased)
 
 * Upgrade to pac4j 3.0.0
-* New multi-module organisation:
+* New multi-module organisation ([#37](https://github.com/pac4j/jax-rs-pac4j/pull/37))
   * Container-specific dependencies are now provided via `org.pac4j.jax-rs.jersey-pac4j` and `org.pac4j.jax-rs.resteasy-pac4j`.
-  * `org.pac4j.jax-rs-pac4j` has been removed.
+  * **Removed** `org.pac4j.jax-rs-pac4j`.
+* **Removed** `readFromSession` of `@Pac4JProfile`: it is not needed anymore.
 
 ### Version 2.2.0 (Unreleased)
 
 * Upgrade to pac4j 2.3.0
-* New multi-module organisation:
+* New multi-module organisation  ([#38](https://github.com/pac4j/jax-rs-pac4j/pull/38)):
   * Container-specific dependencies are now provided via `org.pac4j.jax-rs.jersey-pac4j` and `org.pac4j.jax-rs.resteasy-pac4j`.
   * `org.pac4j.jax-rs-pac4j` is still available but will be removed for 3.0.0.
 * Document and improve `SecurityContext` support ([#32](https://github.com/pac4j/jax-rs-pac4j/issues/32), [#33](https://github.com/pac4j/jax-rs-pac4j/pull/33))
 * **Deprecated** `readFromSession` of `@Pac4JProfile`: it is not needed anymore ([#33](https://github.com/pac4j/jax-rs-pac4j/pull/33))
-* Add `saveInSession` to `@Pac4JCallback`
+* Add `saveInSession` to `@Pac4JCallback` ([#38](https://github.com/pac4j/jax-rs-pac4j/pull/38))
 
 ### Version 2.1.0
 
