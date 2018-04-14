@@ -5,6 +5,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 * Upgrade to pac4j 3.0.0
 * New multi-module organisation ([#37](https://github.com/pac4j/jax-rs-pac4j/pull/37))
   * Container-specific dependencies are now provided via `org.pac4j.jax-rs.jersey-pac4j` and `org.pac4j.jax-rs.resteasy-pac4j`.
+  - Introduces `org.pac4j.jax-rs.jersey225-pac4j` for Jersey before 2.26 thanks to [@pierre-l](https://github.com/pierre-l) ([#40](https://github.com/pac4j/jax-rs-pac4j/pull/40)).
   * **Removed** `org.pac4j.jax-rs-pac4j`.
 * **Removed** `readFromSession` of `@Pac4JProfile`: it is not needed anymore.
 
@@ -13,6 +14,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 * Upgrade to pac4j 2.3.1
 * New multi-module organisation  ([#38](https://github.com/pac4j/jax-rs-pac4j/pull/38)):
   * Container-specific dependencies are now provided via `org.pac4j.jax-rs.jersey-pac4j` and `org.pac4j.jax-rs.resteasy-pac4j`.
+  - Introduces `org.pac4j.jax-rs.jersey226-pac4j` for Jersey after and including 2.26 thanks to [@pierre-l](https://github.com/pierre-l) ([#41](https://github.com/pac4j/jax-rs-pac4j/pull/41)).
   * **Deprecated** `org.pac4j.jax-rs-pac4j`: it is still available but will be removed for 3.0.0.
 * Document and improve `SecurityContext` support ([#32](https://github.com/pac4j/jax-rs-pac4j/issues/32), [#33](https://github.com/pac4j/jax-rs-pac4j/pull/33))
 * **Deprecated** `readFromSession` of `@Pac4JProfile`: it is not needed anymore ([#33](https://github.com/pac4j/jax-rs-pac4j/pull/33))
