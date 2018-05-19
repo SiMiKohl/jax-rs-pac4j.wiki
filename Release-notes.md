@@ -1,6 +1,15 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
-### Version 3.0.0-RC1 (Unreleased)
+### Version 3.0.0 (Unreleased)
+
+* Upgrade to pac4j 3.0.0-RC2
+* Support for CDI in Resteasy and better compliance with various dependency framework thanks to [ganeshs](https://github.com/ganeshs) ([#42](https://github.com/pac4j/jax-rs-pac4j/pull/42))
+
+### Version 2.3.0 (Unreleased)
+
+* Support for CDI in Resteasy and better compliance with various dependency framework thanks to [ganeshs](https://github.com/ganeshs) ([#42](https://github.com/pac4j/jax-rs-pac4j/pull/42)) (backport [commit](https://github.com/pac4j/jax-rs-pac4j/commit/9e95196549c2f58dcc2d85a3d2a230d006e8100a))
+
+### Version 3.0.0-RC1
 
 * Upgrade to pac4j 3.0.0-RC1
 * New multi-module organisation ([#37](https://github.com/pac4j/jax-rs-pac4j/pull/37))
@@ -9,7 +18,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
   * **Removed** `org.pac4j.jax-rs-pac4j`.
 * **Removed** `readFromSession` of `@Pac4JProfile`: it is not needed anymore.
 
-### Version 2.2.0 (Unreleased)
+### Version 2.2.0
 
 * Upgrade to pac4j 2.3.1
 * New multi-module organisation  ([#38](https://github.com/pac4j/jax-rs-pac4j/pull/38)):
