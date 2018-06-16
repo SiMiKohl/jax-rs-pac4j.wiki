@@ -5,11 +5,13 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 * Upgrade to pac4j 3.0.0
 * Support for CDI in Resteasy and better compliance with various dependency framework thanks to [ganeshs](https://github.com/ganeshs) ([#42](https://github.com/pac4j/jax-rs-pac4j/pull/42))
 * Fix a bug where a security filter would remove the profiles of a request previously processed by another security filter ([commit](https://github.com/pac4j/jax-rs-pac4j/commit/045fae4b0bc28655f729f50f4d0753e28ecb2bc4))
+* Simplified `Pac4JValueFactoryProvider.Binder` use for tests ([#43](https://github.com/pac4j/jax-rs-pac4j/issues/43))
 
 ### Version 2.3.0 (Unreleased)
 
 * Support for CDI in Resteasy and better compliance with various dependency framework thanks to [ganeshs](https://github.com/ganeshs) ([#42](https://github.com/pac4j/jax-rs-pac4j/pull/42)) (backport [commit](https://github.com/pac4j/jax-rs-pac4j/commit/9e95196549c2f58dcc2d85a3d2a230d006e8100a))
 * Fix a bug where a security filter would remove the profiles of a request previously processed by another security filter ([commit](https://github.com/pac4j/jax-rs-pac4j/commit/57653c0fd1e33eefb98536be2e28a702d82c0e4a))
+* Simplified `Pac4JValueFactoryProvider.Binder` use for tests ([#43](https://github.com/pac4j/jax-rs-pac4j/issues/43))
 
 ### Version 3.0.0-RC1
 
