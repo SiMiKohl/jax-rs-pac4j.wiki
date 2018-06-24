@@ -3,6 +3,11 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 ### Version 3.0.0
 
 * Upgrade to pac4j 3.0.0
+* New multi-module organisation ([#37](https://github.com/pac4j/jax-rs-pac4j/pull/37))
+  * Container-specific dependencies are now provided via `org.pac4j.jersey-pac4j` and `org.pac4j.resteasy-pac4j`.
+  - Introduces `org.pac4j.jersey225-pac4j` for Jersey before 2.26 thanks to [@pierre-l](https://github.com/pierre-l) ([#40](https://github.com/pac4j/jax-rs-pac4j/pull/40)).
+  * **Removed** `org.pac4j.jax-rs-pac4j`.
+* **Removed** `readFromSession` of `@Pac4JProfile`: it is not needed anymore.
 * Support for CDI in Resteasy and better compliance with various dependency framework thanks to [ganeshs](https://github.com/ganeshs) ([#42](https://github.com/pac4j/jax-rs-pac4j/pull/42) [#34](https://github.com/pac4j/jax-rs-pac4j/issues/34))
 * Fix a bug where a security filter would remove the profiles of a request previously processed by another security filter ([commit](https://github.com/pac4j/jax-rs-pac4j/commit/045fae4b0bc28655f729f50f4d0753e28ecb2bc4))
 * Simplified `Pac4JValueFactoryProvider.Binder` use for tests ([#43](https://github.com/pac4j/jax-rs-pac4j/issues/43))
