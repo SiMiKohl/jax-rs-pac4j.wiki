@@ -1,5 +1,9 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+### Version 3.0.1
+
+* Support the expires attribute in cookies
+
 ### Version 3.0.0
 
 * Upgrade to pac4j 3.0.0
