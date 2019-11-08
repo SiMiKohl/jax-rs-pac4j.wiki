@@ -2,6 +2,10 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 
 ### Version 3.0.2
 
+* the `JaxRsUrlResolver` retains the original unresolved URL when no appropriate WebContext is provided
+
+### Version 3.0.1
+
 * Support the expires attribute in cookies
 * Update to pac4j v3.8.2
 
