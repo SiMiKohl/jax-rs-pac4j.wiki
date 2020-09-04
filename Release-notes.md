@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+### Version 4.0.0
+- Update to pac4j v4
+
 ### Version 3.0.2
 
 * the `JaxRsUrlResolver` retains the original unresolved URL when no appropriate WebContext is provided
