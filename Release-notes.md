@@ -2,6 +2,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 
 ### Version 4.0.0
 - Update to pac4j v4
+- Update to Resteasy v3.1.3
 
 ### Version 3.0.2
 
