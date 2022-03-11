@@ -42,7 +42,7 @@ config.addAuthorizer("custom", new CustomAuthorizer());
 
 2) **RECOMMENDED** the `JaxRsAjaxRequestResolver` as the default callback url resolver, it will ensure that the endpoints won't redirect to the login page but answer 401 in case of authentication error
 
-3) a specific [`SessionStore`](http://www.pac4j.org/docs/session-store.html) using the `setSessionStore(sessionStore)` method (by default, with `JaxRsContextFactoryProvider`, session handling is not supported; with `ServletJaxRsContextFactoryProvider`, it uses the `ServletJaxRsSessionStore` which relies on the underlying Servlet Container HTTP session; and with `GrizzlyJaxRsContextFactoryProvider`, it uses the `GrizzlySessionStore` which relies on the underlying HTTP session managed by Grizzly).
+3) a specific [`SessionStore`](http://www.pac4j.org/docs/session-store.html) using the `setSessionStore(sessionStore)` method (by default, with `Pac4JFeature`, session handling is not supported; with `Pac4JServletFeature`, it uses the `ServletJaxRsSessionStore` which relies on the underlying Servlet Container HTTP session; and with `Pac4JGrizzlyFeature`, it uses the `GrizzlySessionStore` which relies on the underlying HTTP session managed by Grizzly).
 
 4) specific [matchers](http://www.pac4j.org/docs/matchers.html) via the `addMatcher(name, Matcher)` method.
 
@@ -51,26 +51,26 @@ config.addAuthorizer("custom", new CustomAuthorizer());
 
 The configuration is then passed to the various Providers and Features presented previously.
 
-For a bare JAX-RS implementation without session management and annotation-support (here with Jersey, to be adapted):
+For a bare JAX-RS implementation without an default session management and annotation-support (here with Jersey, to be adapted):
 ```java
 resourceConfig
-    .register(new JaxRsContextFactoryProvider(config))
-    .register(new Pac4JSecurityFeature(config));
+    .register(new Pac4JFeature(config))
+    .register(new Pac4JSecurityFeature());
 ```
 
 For a Jersey-based and Servlet-based (e.g., Jetty or Grizzly Servlet) environment with session management, annotation support and method parameters injection:
 ```java
 resourceConfig
-    .register(ServletJaxRsContextFactoryProvider.class)
-    .register(new Pac4JSecurityFeature(config))
+    .register(new Pac4JServletFeature(config))
+    .register(new Pac4JSecurityFeature())
     .register(new Pac4JValueFactoryProvider.Binder());
 ```
 
 For a Jersey-based and Grizzly-based environment without Servlet but session management and annotation support and method parameters injection:
 ```
 resourceConfig
-    .register(new GrizzlyJaxRsContextFactoryProvider(config))
-    .register(new Pac4JSecurityFeature(config))
+    .register(new Pac4JGrizzlyFeature(config))
+    .register(new Pac4JSecurityFeature())
     .register(new Pac4JValueFactoryProvider.Binder());
 ```
 
@@ -83,14 +83,14 @@ For a Resteasy-based and Servlet-based (e.g., Undertow) environment with session
         public Set<Object> getSingletons() {
             Config config = getConfig();
             Set<Object> singletons = new HashSet<>();
-            singletons.add(new Pac4JSecurityFeature(config));
+			singletons.add(new Pac4JServletFeature(config));
+            singletons.add(new Pac4JSecurityFeature());
             return singletons;
         }
 
         @Override
         public Set<Class<?>> getClasses() {
             Set<Class<?>> classes = new HashSet<>();
-            classes.add(ServletJaxRsContextFactoryProvider.class);
             classes.add(Pac4JProfileInjectorFactory.class);
             return classes;
         }
@@ -109,16 +109,15 @@ The developper always need to make some choices on which provider must be used d
 A good practice in this context would be to define a JAX-RS `@Provider` to setup it like so:
 ```java
 @Provider
-public class Pac4JFeature implements Feature {
+public class Pac4JProvider implements Feature {
 
     @Override
     public boolean configure(FeatureContext context) {
         context
-            .register(new JaxRsConfigProvider(config))
+            .register(new Pac4JServletFeature(config))
             .register(new Pac4JSecurityFeature())
-            .register(new Pac4JValueFactoryProvider.Binder()) // only with Jersey
-            .register(new Pac4JProfileInjectorFactory()) // only with Resteasy
-            .register(new ServletJaxRsContextFactoryProvider());
+            .register(new Pac4JValueFactoryProvider.Binder(); // only with Jersey
+            .register(new Pac4JProfileInjectorFactory()); // only with Resteasy
 
         return true;
     }

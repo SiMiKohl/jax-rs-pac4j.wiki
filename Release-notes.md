@@ -1,5 +1,14 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+### Version 5.0.0
+- Update to Java 11
+- Update to pac4j v5.3.1
+- Update to Resteasy v3.15.3
+- Update to Jersey v2.35
+- Separation of the SessionStore from the JaxRsContext
+- Added new SessionStoreProviders 
+- Added implementation-specific Features for easier registration (see [Migration-guide](Migration-guide))
+
 ### Version 4.0.0
 - Update to pac4j v4
 - Update to Resteasy v3.1.3
